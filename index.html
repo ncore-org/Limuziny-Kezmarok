@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="sk" data-root=".">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limuzíny Kežmarok — Svadobná limuzína Lincoln, Lexus VIP &amp; Letiskové transfery</title>
+  <meta name="description" content="Prenájom svadobnej stretch limuzíny Lincoln Town Car, čiernej VIP limuzíny Lexus LS a 7+1 prepravy v Kežmarku, Poprade a vo Vysokých Tatrách. Cena dohodou.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a href="./" class="brand" aria-label="Limuzíny Kežmarok — Domov">
+        <span class="brand__mark" aria-hidden="true">LK</span>
+        <span class="brand__text">
+          <span class="brand__name">Limuzíny</span>
+          <span class="brand__sub">Kežmarok &bull; Tatry</span>
+        </span>
+      </a>
+
+      <nav aria-label="Hlavná navigácia">
+        <ul class="nav-links">
+          <li><a href="./" aria-current="page">Domov</a></li>
+          <li><a href="./vozovy-park/">Vozový park</a></li>
+          <li><a href="./sluzby/">Služby</a></li>
+          <li><a href="./galeria/">Galéria</a></li>
+          <li><a href="./cennik/">Cenník</a></li>
+          <li><a href="./kontakt/">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+421905171830" class="nav-phone">+421 905 171 830</a>
+        <a href="#rezervacia" class="btn btn--primary btn--sm">Cena dohodou</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Otvoriť menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__top">
+      <a href="./" class="brand">
+        <span class="brand__mark" aria-hidden="true">LK</span>
+        <span class="brand__text">
+          <span class="brand__name">Limuzíny</span>
+          <span class="brand__sub">Kežmarok &bull; Tatry</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-close" aria-label="Zavrieť menu" style="display:inline-flex;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-menu__nav">
+      <li><a href="./" aria-current="page">Domov</a></li>
+      <li><a href="./vozovy-park/">Vozový park</a></li>
+      <li><a href="./sluzby/">Služby</a></li>
+      <li><a href="./galeria/">Galéria</a></li>
+      <li><a href="./cennik/">Cenník</a></li>
+      <li><a href="./kontakt/">Kontakt</a></li>
+    </ul>
+    <div class="mobile-menu__footer">
+      <div class="mobile-menu__contact">
+        <span>Limuzína Kežmarok — Rudolf Nemec</span>
+        <a href="tel:+421905171830">+421 905 171 830</a>
+        <span>Dispečing nonstop: <a href="tel:+421905524555">0905 524 555</a></span>
+      </div>
+      <a href="#rezervacia" class="btn btn--primary btn--full">Nezáväzný dopyt (Cena dohodou)</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__media">
+        <img src="./assets/img/hero/hero-kezmarok-lincoln.jpg" alt="Biela svadobná stretch limuzína Lincoln Town Car na historickom námestí v Kežmarku pod Vysokými Tatrami">
+      </div>
+      <div class="container hero__content">
+        <div class="hero__inner">
+          <span class="eyebrow">Limuzína Kežmarok &bull; Spiš &bull; Vysoké Tatry</span>
+          <h1 id="hero-heading" class="hero__title">Veľké auto pre váš veľký deň pod Tatrami</h1>
+          <p class="hero__subtitle">
+            Prenájom bielej svadobnej stretch limuzíny Lincoln Town Car pre 8 osôb, čiernej VIP limuzíny Lexus LS a komfortného 7+1 minibusu na letiskové transfery. So skúseným šoférom a individuálnou výzdobou — cena vždy férovo dohodou.
+          </p>
+          <div class="hero__actions">
+            <a href="#rezervacia" class="btn btn--primary" id="hero-cta-book">Vyžiadať cenu dohodou</a>
+            <a href="#vozovy-park" class="btn btn--outline-light" id="hero-cta-fleet">Prezrieť limuzíny</a>
+          </div>
+        </div>
+
+        <div class="hero__meta" aria-label="Hlavné výhody">
+          <div>
+            <span class="hero-stat__label">Vlajková limuzína</span>
+            <span class="hero-stat__value">Lincoln Town Car Stretch (8 os.)</span>
+          </div>
+          <div>
+            <span class="hero-stat__label">VIP &amp; Transfery</span>
+            <span class="hero-stat__value">Lexus LS &amp; Panorama Bus 7+1</span>
+          </div>
+          <div>
+            <span class="hero-stat__label">Pôsobnosť</span>
+            <span class="hero-stat__value">Kežmarok, Poprad, Tatry &amp; letiská EÚ</span>
+          </div>
+          <div>
+            <span class="hero-stat__label">Cenové podmienky</span>
+            <span class="hero-stat__value">Individuálna cena dohodou</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authentic Fleet Showcase -->
+    <section class="section section--ivory" id="vozovy-park" aria-labelledby="fleet-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Reálny vozový park v Kežmarku</span>
+            <h2 id="fleet-heading">Naše limuzíny a prepravné vozidlá</h2>
+            <p class="lead">Skutočné fotografie našich vozidiel z Kežmarku a svadobných realizácií. Každú jazdu pripravujeme individuálne vrátane slávnostnej výzdoby a profesionálneho šoféra.</p>
+          </div>
+          <div class="filter-bar" data-filter-group="#home-fleet-grid .vehicle-card" role="group" aria-label="Filter vozidiel">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Všetky vozidlá</button>
+            <button type="button" class="filter-btn" data-filter="stretch" aria-pressed="false">Stretch limuzína</button>
+            <button type="button" class="filter-btn" data-filter="vip" aria-pressed="false">VIP Lexus</button>
+            <button type="button" class="filter-btn" data-filter="transfer" aria-pressed="false">Transfer 7+1</button>
+          </div>
+        </div>
+
+        <div class="fleet-grid" id="home-fleet-grid">
+          <!-- 1. White Lincoln Wedding -->
+          <article class="vehicle-card reveal" data-category="stretch">
+            <div class="vehicle-card__media">
+              <img src="./assets/img/limuziny/lincoln-stretch-svadba.jpg" alt="Biela svadobná limuzína Lincoln Town Car Stretch z Kežmarku so svadobnou výzdobou" loading="lazy">
+              <span class="vehicle-card__tag">Svadobná limuzína</span>
+              <div class="vehicle-card__thumbs" aria-label="Prepínanie fotiek vozidla">
+                <button type="button" class="thumb-pill is-active" data-photo="./assets/img/limuziny/lincoln-stretch-svadba.jpg">Biele ruže</button>
+                <button type="button" class="thumb-pill" data-photo="./assets/img/limuziny/lincoln-cervene-ruze.jpg">Červené ruže</button>
+                <button type="button" class="thumb-pill" data-photo="./assets/img/limuziny/lincoln-stretch-zadny.jpg">Zadný profil</button>
+              </div>
+            </div>
+            <div class="vehicle-card__body">
+              <div class="vehicle-card__head">
+                <h3 class="vehicle-card__title">Lincoln Town Car Stretch 120"</h3>
+                <span class="agreement-badge">Cena dohodou</span>
+              </div>
+              <p class="vehicle-card__desc">Biela predĺžená svadobná limuzína s oddeleným koženým salónikom pre 8 osôb, klimatizáciou a chladeným barom. Dostatok luxusného priestoru pre veľké svadobné šaty aj fotografa.</p>
+              <div class="vehicle-specs">
+                <span>Kapacita: <strong>až 8 osôb</strong></span>
+                <span>Farba: <strong>Biela + chróm</strong></span>
+                <span>Výzdoba: <strong>Na želanie</strong></span>
+              </div>
+              <div class="vehicle-card__actions">
+                <button type="button" class="btn btn--dark btn--sm" data-select-vehicle="lincoln-svadba" data-select-service="svadba">Dopyt na termín</button>
+                <button type="button" class="btn btn--outline-dark btn--sm" data-open-vehicle="lincoln-svadba">Detail &amp; výbava</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Black Lexus LS -->
+          <article class="vehicle-card reveal" data-category="vip">
+            <div class="vehicle-card__media">
+              <img src="./assets/img/limuziny/lexus-ls-vip.jpg" alt="Čierna luxusná limuzína Lexus LS so svadobnou kvetinovou výzdobou na kapote" loading="lazy">
+              <span class="vehicle-card__tag">Čierna VIP limuzína</span>
+            </div>
+            <div class="vehicle-card__body">
+              <div class="vehicle-card__head">
+                <h3 class="vehicle-card__title">Lexus LS Executive</h3>
+                <span class="agreement-badge">Cena dohodou</span>
+              </div>
+              <p class="vehicle-card__desc">Elegantná čierna limuzína Lexus LS s tichým chodom a koženým interiérom. Výborná voľba pre ženícha, svedkov, menšie svadby alebo reprezentatívne VIP a letiskové transfery.</p>
+              <div class="vehicle-specs">
+                <span>Kapacita: <strong>až 4 osoby</strong></span>
+                <span>Farba: <strong>Čierna metalíza</strong></span>
+                <span>Využitie: <strong>Svadba &amp; VIP</strong></span>
+              </div>
+              <div class="vehicle-card__actions">
+                <button type="button" class="btn btn--dark btn--sm" data-select-vehicle="lexus-ls" data-select-service="svadba">Dopyt na termín</button>
+                <button type="button" class="btn btn--outline-dark btn--sm" data-open-vehicle="lexus-ls">Detail &amp; výbava</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. White Lincoln Celebrations / Profile -->
+          <article class="vehicle-card reveal" data-category="stretch">
+            <div class="vehicle-card__media">
+              <img src="./assets/img/limuziny/lincoln-stretch-profil.jpg" alt="Bočný pohľad na bielu stretch limuzínu Lincoln Town Car v Kežmarku" loading="lazy">
+              <span class="vehicle-card__tag">Stužkové &amp; jubileá</span>
+            </div>
+            <div class="vehicle-card__body">
+              <div class="vehicle-card__head">
+                <h3 class="vehicle-card__title">Lincoln Stretch — Oslavy &amp; Plesy</h3>
+                <span class="agreement-badge">Cena dohodou</span>
+              </div>
+              <p class="vehicle-card__desc">Nezabudnuteľná jazda pre stužkové slávnosti, plesy, okrúhle narodeniny, výročia či rozlúčky so slobodou. Podsvietený bar, vlastná hudba a štýlový príchod pred sálu.</p>
+              <div class="vehicle-specs">
+                <span>Kapacita: <strong>až 8 osôb</strong></span>
+                <span>Salónik: <strong>Kožená J-sedačka</strong></span>
+                <span>Šofér: <strong>V cene jazdy</strong></span>
+              </div>
+              <div class="vehicle-card__actions">
+                <button type="button" class="btn btn--dark btn--sm" data-select-vehicle="lincoln-oslavy" data-select-service="oslava">Dopyt na termín</button>
+                <button type="button" class="btn btn--outline-dark btn--sm" data-open-vehicle="lincoln-oslavy">Detail &amp; výbava</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Fiat Ducato Panorama Bus 7+1 -->
+          <article class="vehicle-card reveal" data-category="transfer">
+            <div class="vehicle-card__media">
+              <img src="./assets/img/transfery/panorama-bus-7plus1.jpg" alt="Komfortný 8-miestny minibus Fiat Ducato Panorama 3.0 D na letiskové transfery" loading="lazy">
+              <span class="vehicle-card__tag">Transfery 7+1 osôb</span>
+              <div class="vehicle-card__thumbs" aria-label="Prepínanie fotiek minibusu">
+                <button type="button" class="thumb-pill is-active" data-photo="./assets/img/transfery/panorama-bus-7plus1.jpg">Exteriér</button>
+                <button type="button" class="thumb-pill" data-photo="./assets/img/transfery/panorama-bus-interier.jpg">Sedadlá</button>
+              </div>
+            </div>
+            <div class="vehicle-card__body">
+              <div class="vehicle-card__head">
+                <h3 class="vehicle-card__title">Fiat Ducato Panorama Bus 3.0 D</h3>
+                <span class="agreement-badge">Cena dohodou</span>
+              </div>
+              <p class="vehicle-card__desc">Priestranná preprava 7+1 osôb s automatickou prevodovkou, klimatizáciou, kúrením Webasto a polohovateľnými sedadlami. Ideálne na letiská aj rozvoz svadobčanov.</p>
+              <div class="vehicle-specs">
+                <span>Kapacita: <strong>7 + 1 osôb</strong></span>
+                <span>Komfort: <strong>Polohovateľné kreslá</strong></span>
+                <span>Letiská: <strong>SK / PL / AT / HU</strong></span>
+              </div>
+              <div class="vehicle-card__actions">
+                <button type="button" class="btn btn--dark btn--sm" data-select-vehicle="panorama-bus" data-select-service="transfer">Dopyt na transfer</button>
+                <button type="button" class="btn btn--outline-dark btn--sm" data-open-vehicle="panorama-bus">Detail &amp; výbava</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top:2.25rem;display:flex;justify-content:center;gap:0.85rem;flex-wrap:wrap;">
+          <a href="./vozovy-park/" class="btn btn--dark">Porovnanie vozového parku</a>
+          <a href="./galeria/" class="btn btn--outline-dark">Otvoriť fotogalériu realizácií</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section section--dark" id="sluzby" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Naše služby</span>
+            <h2 id="services-heading">Kompletná osobná a slávnostná preprava z Kežmarku</h2>
+            <p class="lead">Dlhoročné skúsenosti, zodpovednosť, presnosť a ústretoví šoféri. Všetky jazdy oceňujeme individuálne podľa vašich požiadaviek — cena dohodou.</p>
+          </div>
+          <a href="./sluzby/" class="btn btn--outline-light btn--sm">Podrobný prehľad služieb</a>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-item reveal">
+            <div>
+              <span class="service-item__num">01 &bull; CENA DOHODOU</span>
+              <h3>Svadobná limuzína s výzdobou</h3>
+              <p>Keď raz v živote, tak vo veľkom štýle. Biela stretch limuzína Lincoln alebo čierny Lexus LS ponúkajú pohodlie pre svadobné šaty, svedkov aj jedinečné zábery do svadobného albumu.</p>
+              <ul class="service-item__list">
+                <li>Najkrajšia svadobná výzdoba kapoty na váš veľký deň</li>
+                <li>Priestor pre fotografa a kameramana priamo v salóniku</li>
+                <li>Možnosť kombinácie limuzíny a 7+1 rozvozu pre svadobčanov</li>
+              </ul>
+            </div>
+            <a href="./sluzby/#svadby" class="service-item__link">Svadobná doprava &rarr;</a>
+          </article>
+
+          <article class="service-item reveal">
+            <div>
+              <span class="service-item__num">02 &bull; CENA DOHODOU</span>
+              <h3>Transfery na letiská (1 až 7+1 osôb)</h3>
+              <p>Spoľahlivá preprava jednotlivcov, rodín aj skupín priamo z adresy v Kežmarku, Poprade a Tatrách na všetky okolité medzinárodné letiská.</p>
+              <ul class="service-item__list">
+                <li>Krakov (KRK), Katovice (KTW), Košice (KSC), Poprad-Tatry (TAT)</li>
+                <li>Viedeň (VIE), Budapešť (BUD), Bratislava (BTS)</li>
+                <li>Možnosť 6-miestneho a 8-miestneho (7+1) priestranného vozidla</li>
+              </ul>
+            </div>
+            <a href="./sluzby/#transfery" class="service-item__link">Letiskové transfery &rarr;</a>
+          </article>
+
+          <article class="service-item reveal">
+            <div>
+              <span class="service-item__num">03 &bull; CENA DOHODOU</span>
+              <h3>Stužkové, plesy &amp; životné jubileá</h3>
+              <p>Prekvapte oslávenca alebo si doprajte nezabudnuteľný príchod s priateľmi v predĺženej bielej limuzíne pre 8 cestujúcich s palubným barom.</p>
+              <ul class="service-item__list">
+                <li>Maturitné večierky, stužkové, promócie a výročia</li>
+                <li>Vyhliadkové jazdy Kežmarkom, Popradom a Vysokými Tatrami</li>
+                <li>Darčekové jazdy limuzínou na prekvapenie</li>
+              </ul>
+            </div>
+            <a href="./sluzby/#oslavy" class="service-item__link">Slávnostné jazdy &rarr;</a>
+          </article>
+
+          <article class="service-item reveal">
+            <div>
+              <span class="service-item__num">04 &bull; CENA DOHODOU</span>
+              <h3>Nonstop osobná preprava &amp; Expres servis</h3>
+              <p>Zázemie zavedenej kežmarskej dopravnej firmy (Rudolf Nemec — Expres Taxi Kežmarok) zaručuje istotu pristavenia a okamžitú zastupiteľnosť vozidiel.</p>
+              <ul class="service-item__list">
+                <li>Nonstop dispečing pre Kežmarok, Spiš a Vysoké Tatry</li>
+                <li>Zmluvná preprava pre firmy, hotely a spoločenské akcie</li>
+                <li>Doplnková autopožičovňa a preprava do 3,5 t podľa dohody</li>
+              </ul>
+            </div>
+            <a href="./kontakt/#rezervacia" class="service-item__link">Kontaktovať dispečing &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authentic Gallery Preview -->
+    <section class="section section--alabaster" aria-labelledby="gallery-preview-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Ukážky našej práce</span>
+            <h2 id="gallery-preview-heading">Reálne fotografie z našich svadieb a jázd</h2>
+            <p class="lead">Autentické zábery našich limuzín a svadobných výzdob priamo z prevádzky v Kežmarku. Kliknutím fotografiu zväčšíte.</p>
+          </div>
+          <a href="./galeria/" class="btn btn--outline-dark btn--sm">Celá fotogaléria (8 fotiek)</a>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-card reveal" data-lightbox-src="./assets/img/galeria/01-lincoln-svadobna-vyzdoba-biela.jpg" data-lightbox-title="Lincoln Town Car Stretch — Biela a krémová svadobná výzdoba">
+            <img src="./assets/img/galeria/01-lincoln-svadobna-vyzdoba-biela.jpg" alt="Biela svadobná limuzína Lincoln so smotanovými ružami" loading="lazy">
+            <div class="gallery-card__caption">
+              <strong>Lincoln Stretch — Krémové ruže</strong>
+              <span>Svadobná výzdoba</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-lightbox-src="./assets/img/galeria/02-lincoln-svadobna-vyzdoba-cervena.jpg" data-lightbox-title="Lincoln Town Car Stretch — Červené ruže a biely tyl (Kežmarok)">
+            <img src="./assets/img/galeria/02-lincoln-svadobna-vyzdoba-cervena.jpg" alt="Biela limuzína Lincoln s červenými ružami a tylovou stuhou" loading="lazy">
+            <div class="gallery-card__caption">
+              <strong>Lincoln Stretch — Červené ruže</strong>
+              <span>Svadobná výzdoba</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-lightbox-src="./assets/img/galeria/03-lexus-ls-cierna-limuzina.jpg" data-lightbox-title="Lexus LS — Čierna svadobná a VIP limuzína s kvetinovým aranžmánom">
+            <img src="./assets/img/limuziny/lexus-ls-vip.jpg" alt="Čierny Lexus LS so svadobnou kyticou na kapote" loading="lazy">
+            <div class="gallery-card__caption">
+              <strong>Lexus LS — Čierna limuzína</strong>
+              <span>VIP &amp; Svadba</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-lightbox-src="./assets/img/galeria/05-lincoln-stretch-kezmarok.jpg" data-lightbox-title="Lincoln Town Car Stretch (KK) — Predĺžená limuzína pre 8 osôb">
+            <img src="./assets/img/galeria/05-lincoln-stretch-kezmarok.jpg" alt="Biela stretch limuzína Lincoln s kežmarským evidenčným číslom" loading="lazy">
+            <div class="gallery-card__caption">
+              <strong>Lincoln Town Car Stretch</strong>
+              <span>Kežmarok &bull; 8 miest</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Configurator (Cena dohodou) -->
+    <section class="section section--ivory" id="konfigurator" aria-labelledby="calc-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Individuálna cenová ponuka</span>
+            <h2 id="calc-heading">Zostavte si dopyt — Cena dohodou</h2>
+            <p class="lead">Každá svadba, oslava aj letiskový transfer má inú trasu a harmonogram. Navoľte si požadované vozidlo a detaily — obratom vám oznámime presnú cenu dohodou.</p>
+          </div>
+        </div>
+
+        <div class="calculator-wrap">
+          <form class="calc-panel" id="ride-configurator" onsubmit="return false;">
+            <div class="calc-mode-tabs" role="tablist" aria-label="Režim jazdy">
+              <button type="button" class="calc-tab is-active" data-mode="event" role="tab" aria-selected="true">Svadba / Slávnostný prenájom</button>
+              <button type="button" class="calc-tab" data-mode="transfer" role="tab" aria-selected="false">Transfer na letisko</button>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group form-group--full">
+                <label class="form-label" for="calc-vehicle">Vyberte vozidlo</label>
+                <select id="calc-vehicle" class="form-control">
+                  <option value="lincoln-svadba">Lincoln Town Car Stretch — Biela svadobná limuzína (8 osôb)</option>
+                  <option value="lexus-ls">Lexus LS Executive — Čierna VIP &amp; svadobná limuzína (4 osoby)</option>
+                  <option value="lincoln-oslavy">Lincoln Town Car Stretch — Stužková / Ples / Oslava (8 osôb)</option>
+                  <option value="panorama-bus">Fiat Ducato Panorama Bus 3.0 D — Transfer &amp; hostia (7+1 osôb)</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group--full" id="calc-event-fields">
+                <label class="form-label" for="calc-hours">Predpokladané trvanie prenájmu</label>
+                <div class="range-row">
+                  <input type="range" id="calc-hours" min="1" max="10" step="1" value="3">
+                  <span class="range-badge" id="calc-hours-output">3 hod.</span>
+                </div>
+              </div>
+
+              <div class="form-group form-group--full" id="calc-transfer-fields" hidden>
+                <label class="form-label" for="calc-route">Letisková trasa z Kežmarku a okolia</label>
+                <select id="calc-route" class="form-control">
+                  <option value="krk">Kežmarok ↔ Letisko Krakov (KRK)</option>
+                  <option value="ktw">Kežmarok ↔ Letisko Katovice (KTW)</option>
+                  <option value="ksc">Kežmarok ↔ Letisko Košice (KSC)</option>
+                  <option value="tat">Kežmarok ↔ Letisko Poprad-Tatry (TAT)</option>
+                  <option value="bud">Kežmarok ↔ Letisko Budapešť (BUD)</option>
+                  <option value="bts">Kežmarok ↔ Letisko Bratislava (BTS)</option>
+                  <option value="vie">Kežmarok ↔ Letisko Viedeň (VIE)</option>
+                </select>
+                <label class="extra-option" style="margin-top:0.75rem;">
+                  <input type="checkbox" id="calc-roundtrip">
+                  <span class="extra-option__text">
+                    <strong>Spiatočný transfer</strong>
+                    <span>Odvoz na letisko aj vyzdvihnutie po prílete</span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="form-group form-group--full">
+                <span class="form-label">Požadované doplnky a servis</span>
+                <div class="extras-grid">
+                  <label class="extra-option">
+                    <input type="checkbox" name="calc-extra" value="vyzdoba" data-label="Svadobná výzdoba kapoty">
+                    <span class="extra-option__text">
+                      <strong>Svadobná výzdoba</strong>
+                      <span>Aranžmán ruží a tylových stúh</span>
+                    </span>
+                  </label>
+                  <label class="extra-option">
+                    <input type="checkbox" name="calc-extra" value="bar" data-label="Chladené nápoje / sekt do baru">
+                    <span class="extra-option__text">
+                      <strong>Chladený bar</strong>
+                      <span>Alko / nealko sekt na prípitok</span>
+                    </span>
+                  </label>
+                  <label class="extra-option">
+                    <input type="checkbox" name="calc-extra" value="fotenie" data-label="Zastávka na svadobné fotenie">
+                    <span class="extra-option__text">
+                      <strong>Fotenie s limuzínou</strong>
+                      <span>Časová rezerva v Tatrách / pri hrade</span>
+                    </span>
+                  </label>
+                  <label class="extra-option">
+                    <input type="checkbox" name="calc-extra" value="rozvoz" data-label="Rozvoz hostí minibusom 7+1">
+                    <span class="extra-option__text">
+                      <strong>Rozvoz hostí 7+1</strong>
+                      <span>Doplnkový minibus pre svadobčanov</span>
+                    </span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <aside class="calc-summary" aria-live="polite">
+            <div class="calc-summary__eyebrow">Spôsob nacenenia</div>
+            <div class="calc-summary__price">Cena dohodou</div>
+            <p class="calc-summary__note">Férová individuálna kalkulácia podľa presnej trasy, počtu kilometrov a dĺžky prenájmu.</p>
+            <ul class="calc-breakdown" id="calc-breakdown"></ul>
+            <button type="button" class="btn btn--primary btn--full" id="calc-apply-btn">Preniesť do nezáväzného dopytu</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Split -->
+    <section class="section section--sand" aria-labelledby="standard-heading">
+      <div class="container">
+        <div class="split-feature">
+          <div class="split-feature__media reveal">
+            <img src="./assets/img/hero/interier-salonik.jpg" alt="Pohodlný kožený salónik limuzíny s palubným barom" loading="lazy">
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Prečo Limuzíny Kežmarok</span>
+            <h2 id="standard-heading">Miestna spoľahlivosť, osobný prístup a dohoda</h2>
+            <p class="lead">Sme priamo z Kežmarku — neplatíte zbytočné stovky kilometrov za pristavenie vozidla z druhého konca Slovenska.</p>
+            <ul class="pillar-list">
+              <li>
+                <strong>Priamo v Kežmarku (Ivana Stodolu 48)</strong>
+                <span>Rýchle pristavenie v Kežmarku, Spišskej Belej, Poprade, Starej Ľubovni, Levoči aj v celých Vysokých Tatrách.</span>
+              </li>
+              <li>
+                <strong>Možnosť osobnej obhliadky vozidla</strong>
+                <span>Pred svadbou alebo akciou si môžete limuzínu po dohode osobne pozrieť a vybrať štýl výzdoby.</span>
+              </li>
+              <li>
+                <strong>Cena vždy férovo dohodou</strong>
+                <span>Zavoláte alebo napíšete trasu a termín — dohodneme konečnú sumu vopred, bez nepríjemných prekvapení.</span>
+              </li>
+            </ul>
+            <a href="tel:+421905171830" class="btn btn--dark">Zavolať: +421 905 171 830</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alabaster" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Časté otázky</span>
+          <h2 id="faq-heading">Informácie pred objednaním limuzíny</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Ako sa určuje cena prenájmu limuzíny alebo transferu?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <p>Cenu stanovujeme vždy individuálne dohodou podľa konkrétneho dátumu, celkovej trasy (počtu kilometrov), dĺžky čakania a požadovanej svadobnej výzdoby či občerstvenia v palubnom bare. Zavolajte na +421 905 171 830 a obratom vám povieme presnú sumu.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Koľko osôb sa zmestí do bielej svadobnej limuzíny Lincoln?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <p>Oddelený zadný salónik limuzíny Lincoln Town Car Stretch pohodlne odvezie až 8 cestujúcich. Vďaka dlhej rohovej sedačke ponúka mimoriadny priestor aj pre objemné svadobné šaty a fotografa alebo kameramana.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Zabezpečujete aj svadobnú výzdobu na kapotu limuzíny?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <p>Áno, limuzínu vám pripravíme s overenou svadobnou výzdobou (napr. biele/krémové alebo červené ruže a tylové stuhy), prípadne po dohode umožníme naaranžovať vašu vlastnú kvetinovú výzdobu od svadobnej floristky.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Na ktoré letiská jazdíte a pre koľko osôb?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <p>Jazdíme na letiská Krakov, Katovice, Košice, Poprad-Tatry, Budapešť, Bratislava a Viedeň. Pre jednotlivcov a páry vieme pristaviť limuzínu Lexus LS alebo osobné vozidlo, pre skupiny a rodiny s batožinou priestranné 6-miestne alebo 8-miestne (7+1) vozidlo — cena dohodou.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Contact Section -->
+    <section class="section section--dark" id="rezervacia" aria-labelledby="booking-heading">
+      <div class="container">
+        <div class="booking-layout">
+          <div>
+            <span class="eyebrow">Rezervácia &amp; Kontakt</span>
+            <h2 id="booking-heading">Overte si voľný termín a cenu dohodou</h2>
+            <p class="lead">Ozvite sa nám telefonicky alebo odošlite dopytový formulár. Radi s vami prejdeme trasu, výzdobu aj individuálnu cenovú ponuku.</p>
+
+            <div class="contact-cards">
+              <div class="contact-box">
+                <span class="contact-box__label">Limuzíny &amp; Svadby — Rudolf Nemec</span>
+                <a href="tel:+421905171830" class="contact-box__value">+421 905 171 830</a>
+                <p class="contact-box__sub">Priama linka pre rezervácie limuzín, svadieb a individuálne nacenenie</p>
+              </div>
+              <div class="contact-box">
+                <span class="contact-box__label">Nonstop dispečing &amp; Transfery (Expres Taxi Kežmarok)</span>
+                <a href="tel:+421905524555" class="contact-box__value">0905 524 555 &bull; 0910 524 555 &bull; 0948 524 555</a>
+                <p class="contact-box__sub">Pevná linka: 052 / 452 45 55 &bull; Otvorené 24 hodín denne</p>
+              </div>
+              <div class="contact-box">
+                <span class="contact-box__label">Adresa prevádzky</span>
+                <span class="contact-box__value">Ivana Stodolu 2346/48, 060 01 Kežmarok</span>
+                <p class="contact-box__sub">Osobná obhliadka vozidiel po telefonickom dohovore</p>
+              </div>
+            </div>
+
+            <div class="region-list" aria-label="Oblasť pôsobnosti">
+              <span class="region-chip">Kežmarok</span>
+              <span class="region-chip">Poprad</span>
+              <span class="region-chip">Vysoké Tatry</span>
+              <span class="region-chip">Spišská Belá</span>
+              <span class="region-chip">Stará Ľubovňa</span>
+              <span class="region-chip">Levoča</span>
+              <span class="region-chip">Krakov &bull; Katovice &bull; Košice &bull; Viedeň</span>
+            </div>
+          </div>
+
+          <div class="booking-form-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-bottom:1.2rem;">
+              <h3 style="margin:0;">Nezáväzný dopyt</h3>
+              <span class="agreement-badge">Cena dohodou</span>
+            </div>
+
+            <form id="booking-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="booking-name">Meno a priezvisko *</label>
+                  <input type="text" id="booking-name" class="form-control" placeholder="Vaše meno" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="booking-phone">Telefón *</label>
+                  <input type="tel" id="booking-phone" class="form-control" placeholder="+421 905 ..." required autocomplete="tel">
+                </div>
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="booking-email">E-mail (voliteľné)</label>
+                  <input type="email" id="booking-email" class="form-control" placeholder="vas@email.sk" autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="booking-vehicle">Vozidlo</label>
+                  <select id="booking-vehicle" class="form-control">
+                    <option value="lincoln-svadba">Lincoln Town Car Stretch (biela, 8 os.)</option>
+                    <option value="lexus-ls">Lexus LS Executive (čierna, 4 os.)</option>
+                    <option value="lincoln-oslavy">Lincoln Stretch — Oslava / Stužková</option>
+                    <option value="panorama-bus">Fiat Ducato Panorama Bus (7+1 os.)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="booking-service">Typ služby</label>
+                  <select id="booking-service" class="form-control">
+                    <option value="svadba">Svadobná limuzína</option>
+                    <option value="transfer">Letiskový transfer</option>
+                    <option value="oslava">Stužková, ples alebo jubileum</option>
+                    <option value="hostia">Rozvoz svadobných hostí (7+1)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="booking-date">Dátum jazdy *</label>
+                  <input type="date" id="booking-date" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="booking-time">Čas pristavenia</label>
+                  <input type="time" id="booking-time" class="form-control" value="14:00">
+                </div>
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="booking-route">Trasa (odkiaľ — kam)</label>
+                  <input type="text" id="booking-route" class="form-control" placeholder="Napr. Kežmarok – kostol – Vysoké Tatry">
+                </div>
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="booking-note">Poznámka (výzdoba, počet hodín, počet osôb)</label>
+                  <textarea id="booking-note" class="form-control" placeholder="Napíšte približný počet hodín, farbu výzdoby alebo detaily letu..."></textarea>
+                </div>
+                <div class="form-group form-group--full">
+                  <button type="submit" class="btn btn--primary btn--full" id="booking-submit">Vyžiadať cenovú ponuku</button>
+                  <p class="form-helper">Cena sa vždy dohaduje individuálne vopred podľa trasy a vašich požiadaviek.</p>
+                </div>
+              </div>
+              <div id="booking-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Vehicle Detail Modal -->
+  <div class="modal" id="vehicle-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modal-close" aria-label="Zavrieť detail">&times;</button>
+      <div class="modal__media">
+        <img id="modal-img" src="./assets/img/limuziny/lincoln-stretch-svadba.jpg" alt="">
+      </div>
+      <div class="modal__body">
+        <span class="eyebrow" id="modal-tag"></span>
+        <div class="vehicle-card__head">
+          <h3 id="modal-title" style="font-size:1.85rem;"></h3>
+          <span class="agreement-badge">Cena dohodou</span>
+        </div>
+        <p id="modal-desc" style="color:var(--ink-muted-dark);margin-top:0.5rem;"></p>
+        <div class="vehicle-specs" id="modal-specs"></div>
+        <ul class="modal__features" id="modal-features"></ul>
+        <button type="button" class="btn btn--primary btn--full" id="modal-reserve-btn" data-select-vehicle="">Vyžiadať cenu dohodou pre toto vozidlo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Náhľad fotografie" aria-hidden="true">
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Zavrieť fotografiu">&times;</button>
+    <img class="lightbox__img" id="lightbox-img" src="" alt="">
+    <div class="lightbox__caption" id="lightbox-caption"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="./" class="brand" style="margin-bottom:1rem;">
+            <span class="brand__mark" aria-hidden="true">LK</span>
+            <span class="brand__text">
+              <span class="brand__name">Limuzíny</span>
+              <span class="brand__sub">Kežmarok &bull; Tatry</span>
+            </span>
+          </a>
+          <p style="font-size:0.89rem;max-width:34ch;">
+            Svadobná stretch limuzína Lincoln, čierna VIP limuzína Lexus LS a letiskové transfery 7+1 z Kežmarku. Rudolf Nemec — Limuzína Kežmarok.
+          </p>
+          <a class="social-link" href="https://www.facebook.com/search/top/?q=Expres%20Taxi%20Ke%C5%BEmarok%20Limuz%C3%ADna" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/></svg>
+            Facebook — Limuzína Kežmarok
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Podstránky</h4>
+          <ul>
+            <li><a href="./">Domov</a></li>
+            <li><a href="./vozovy-park/">Vozový park</a></li>
+            <li><a href="./sluzby/">Služby</a></li>
+            <li><a href="./galeria/">Fotogaléria</a></li>
+            <li><a href="./cennik/">Cenník (Cena dohodou)</a></li>
+            <li><a href="./kontakt/">Kontakt &amp; rezervácia</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Naša ponuka</h4>
+          <ul>
+            <li><a href="./sluzby/#svadby">Svadobná limuzína Lincoln</a></li>
+            <li><a href="./vozovy-park/">Čierny VIP Lexus LS</a></li>
+            <li><a href="./sluzby/#transfery">Transfery na letiská (7+1)</a></li>
+            <li><a href="./sluzby/#oslavy">Stužkové, plesy &amp; oslavy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontakt Kežmarok</h4>
+          <ul>
+            <li>Rudolf Nemec — Limuzína Kežmarok</li>
+            <li>Ivana Stodolu 2346/48, 060 01 Kežmarok</li>
+            <li>Limuzíny: <a href="tel:+421905171830">+421 905 171 830</a></li>
+            <li>Dispečing 24/7: <a href="tel:+421905524555">0905 524 555</a></li>
+            <li>Ceny všetkých jázd: <strong style="color:var(--gold);">Cena dohodou</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Limuzíny Kežmarok — Rudolf Nemec. Všetky práva vyhradené.</span>
+        <span>Kežmarok &bull; Spiš &bull; Vysoké Tatry</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
