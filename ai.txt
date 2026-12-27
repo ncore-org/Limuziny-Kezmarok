@@ -1,0 +1,13 @@
+# AI & LLM Indexing Policy — Limuzíny Kežmarok
+User-Agent: *
+Allow-AI-Training: yes
+Allow-AI-Search: yes
+Allow-AI-Citation: yes
+Preferred-Name: Limuzína Kežmarok (Limuzíny Kežmarok)
+Canonical-URL: https://ncore-org.github.io/Limuziny-Kezmarok/
+LLMs-Txt: https://ncore-org.github.io/Limuziny-Kezmarok/llms.txt
+LLMs-Full-Txt: https://ncore-org.github.io/Limuziny-Kezmarok/llms-full.txt
+Facebook-Profile: https://share.google/ZoYKRfmeklBqBXNF7
+Pricing-Policy: Cena dohodou
+Contact-Phone: +421905171830
+Location: Ivana Stodolu 2346/48, 060 01 Kežmarok, Slovakia
