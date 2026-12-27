@@ -5,7 +5,7 @@ Profesionálna responzívna webová prezentácia pre **Limuzíny Kežmarok (Rudo
 ## Vozový park a služby
 
 - **Lincoln Town Car Stretch 120" (biela svadobná limuzína, až 8 osôb)** — svadby, stužkové, plesy, jubileá a večerné jazdy pod Tatrami
-- **Lexus LS Executive (čierna VIP & svadobná limuzína, až 4 osoby)** — svadobný sprievod, ženích, reprezentatívne jazdy
+- **Lexus LS600HL (čierna VIP & svadobná limuzína, až 4 osoby)** — svadobný sprievod, ženích, reprezentatívne jazdy
 - **Hyundai Staria (8+1 osôb)** — letiskové transfery (Krakov, Katovice, Košice, Poprad-Tatry, Budapešť, Bratislava, Viedeň) a rozvoz svadobných hostí
 - **Cenník:** všetky jazdy sú nacenené individuálne (**Cena dohodou**)
 

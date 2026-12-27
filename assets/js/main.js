@@ -15,7 +15,7 @@
       seats: 'až 8 osôb',
       length: 'cca 9,5 m (120")',
       color: 'Biela s chrómovými doplnkami',
-      image: `${ROOT}/assets/img/limuziny/lincoln-dlhy-profil.jpg`,
+      image: `${ROOT}/assets/img/limuziny/lincoln-nova-profil.jpg`,
       summary:
         'Ikonická biela predĺžená limuzína Lincoln Town Car priamo v Kežmarku. Ponúka veľkorysý priestor pre nevestu s bohatými svadobnými šatami, ženícha, svedkov aj svadobného fotografa či kameramana.',
       features: [
@@ -30,7 +30,7 @@
       ],
     },
     'lexus-ls': {
-      name: 'Lexus LS Executive — Čierna VIP & svadobná limuzína',
+      name: 'Lexus LS600HL — Čierna VIP & svadobná limuzína',
       category: 'vip',
       tag: 'Čierna VIP limuzína',
       seats: 'až 4 osoby',
@@ -57,7 +57,7 @@
       seats: 'až 8 osôb',
       length: 'cca 9,5 m (120")',
       color: 'Biela slávnostná',
-      image: `${ROOT}/assets/img/limuziny/lincoln-stretch-profil.jpg`,
+      image: `${ROOT}/assets/img/limuziny/lincoln-interier.jpg`,
       summary:
         'Doprajte sebe alebo blízkym nezabudnuteľný príchod na stužkovú slávnosť, ples, okrúhle životné jubileum, výročie sobáša či rozlúčku so slobodou v Kežmarku, Poprade a pod Tatrami.',
       features: [
@@ -573,4 +573,29 @@
   } else {
     revealItems.forEach((el) => el.classList.add('is-visible'));
   }
+
+  // ---- Poradca výberu vozidla + mobilná lišta ----
+  (() => {
+    const btn = document.getElementById('advisor-btn');
+    if (btn) {
+      btn.addEventListener('click', () => {
+        const ev = document.getElementById('advisor-event').value;
+        const n = parseInt(document.getElementById('advisor-people').value, 10);
+        let id;
+        if (ev === 'transfer') id = n <= 2 ? 'lexus-ls' : 'hyundai-staria';
+        else if (ev === 'vip') id = n <= 2 ? 'lexus-ls' : 'hyundai-staria';
+        else id = n <= 2 ? 'lexus-ls' : (n <= 6 ? 'lincoln-svadba' : 'ford-excursion');
+        const v = FLEET_DATA[id];
+        const out = document.getElementById('advisor-result');
+        if (!v || !out) return;
+        out.innerHTML = `<div class="advisor-card"><img src="${v.image}" alt="${v.name}"><div class="advisor-card__body"><h3>${v.name}</h3><p>${v.summary}</p><div><a class="btn btn--primary btn--sm" href="${ROOT}/kontakt/?vozidlo=${id}#rezervacia">Vyžiadať ponuku (cena dohodou)</a></div></div></div>`;
+      });
+    }
+    if (!document.querySelector('.sticky-cta')) {
+      const bar = document.createElement('div');
+      bar.className = 'sticky-cta';
+      bar.innerHTML = `<a href="tel:+421905171830">Zavolať</a><a href="${ROOT}/kontakt/#rezervacia">Dopyt (cena dohodou)</a>`;
+      document.body.appendChild(bar);
+    }
+  })();
 })();

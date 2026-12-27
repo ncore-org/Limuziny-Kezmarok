@@ -320,6 +320,7 @@
           <li><a href="./sluzby/">Služby</a></li>
           <li><a href="./galeria/">Galéria</a></li>
           <li><a href="./historia/">História</a></li>
+          <li><a href="./blog/">Blog</a></li>
           <li><a href="./cennik/">Cenník</a></li>
           <li><a href="./kontakt/">Kontakt</a></li>
         </ul>
@@ -362,6 +363,7 @@
       <li><a href="./sluzby/">Služby</a></li>
       <li><a href="./galeria/">Galéria</a></li>
           <li><a href="./historia/">História</a></li>
+          <li><a href="./blog/">Blog</a></li>
       <li><a href="./cennik/">Cenník</a></li>
       <li><a href="./kontakt/">Kontakt</a></li>
     </ul>
@@ -436,12 +438,13 @@
           <!-- 1. White Lincoln Wedding -->
           <article class="vehicle-card reveal" data-category="stretch">
             <div class="vehicle-card__media">
-              <img src="./assets/img/limuziny/lincoln-stretch-svadba.jpg" alt="Biela svadobná limuzína Lincoln Town Car Stretch z Kežmarku so svadobnou výzdobou" loading="lazy">
+              <img src="./assets/img/limuziny/lincoln-nova-profil.jpg" alt="Biela stretch limuzína Lincoln Town Car 120 palcov, bočný pohľad" loading="lazy">
               <span class="vehicle-card__tag">Svadobná limuzína</span>
               <div class="vehicle-card__thumbs" aria-label="Prepínanie fotiek vozidla">
-                <button type="button" class="thumb-pill is-active" data-photo="./assets/img/limuziny/lincoln-stretch-svadba.jpg">Biele ruže</button>
-                <button type="button" class="thumb-pill" data-photo="./assets/img/limuziny/lincoln-cervene-ruze.jpg">Červené ruže</button>
-                <button type="button" class="thumb-pill" data-photo="./assets/img/limuziny/lincoln-stretch-zadny.jpg">Zadný profil</button>
+                <button type="button" class="thumb-pill is-active" data-photo="./assets/img/limuziny/lincoln-nova-profil.jpg">Profil</button>
+                <button type="button" class="thumb-pill" data-photo="./assets/img/limuziny/lincoln-nova-predok.jpg">Predok</button>
+                <button type="button" class="thumb-pill" data-photo="./assets/img/limuziny/lincoln-interier.jpg">Interiér</button>
+                <button type="button" class="thumb-pill" data-photo="./assets/img/limuziny/lincoln-dlhy-profil.jpg">Z boku</button>
               </div>
             </div>
             <div class="vehicle-card__body">
@@ -470,7 +473,7 @@
             </div>
             <div class="vehicle-card__body">
               <div class="vehicle-card__head">
-                <h3 class="vehicle-card__title">Lexus LS Executive</h3>
+                <h3 class="vehicle-card__title">Lexus LS600HL</h3>
                 <span class="agreement-badge">Cena dohodou</span>
               </div>
               <p class="vehicle-card__desc">Elegantná čierna limuzína Lexus LS s tichým chodom a koženým interiérom. Výborná voľba pre ženícha, svedkov, menšie svadby alebo reprezentatívne VIP a letiskové transfery.</p>
@@ -489,8 +492,13 @@
           <!-- 3. White Lincoln Celebrations / Profile -->
           <article class="vehicle-card reveal" data-category="stretch">
             <div class="vehicle-card__media">
-              <img src="./assets/img/limuziny/lincoln-stretch-profil.jpg" alt="Bočný pohľad na bielu stretch limuzínu Lincoln Town Car v Kežmarku" loading="lazy">
-              <span class="vehicle-card__tag">Stužkové &amp; jubileá</span>
+              <img src="./assets/img/limuziny/lincoln-interier.jpg" alt="Interiér bielej stretch limuzíny Lincoln — kožené sedenie, bar a podsvietený strop" loading="lazy">
+              <span class="vehicle-card__tag">Interiér &amp; bar</span>
+              <div class="vehicle-card__thumbs">
+                <button type="button" class="thumb-pill is-active" data-photo="./assets/img/limuziny/lincoln-interier.jpg">Interiér</button>
+                <button type="button" class="thumb-pill" data-photo="./assets/img/limuziny/lincoln-nova-predok.jpg">Predok</button>
+                <button type="button" class="thumb-pill" data-photo="./assets/img/limuziny/lincoln-nova-profil.jpg">Profil</button>
+              </div>
             </div>
             <div class="vehicle-card__body">
               <div class="vehicle-card__head">
@@ -718,7 +726,7 @@
                 <label class="form-label" for="calc-vehicle">Vyberte vozidlo</label>
                 <select id="calc-vehicle" class="form-control">
                   <option value="lincoln-svadba">Lincoln Town Car Stretch — Biela svadobná limuzína (8 osôb)</option>
-                  <option value="lexus-ls">Lexus LS Executive — Čierna VIP &amp; svadobná limuzína (4 osoby)</option>
+                  <option value="lexus-ls">Lexus LS600HL — Čierna VIP &amp; svadobná limuzína (4 osoby)</option>
                   <option value="lincoln-oslavy">Lincoln Town Car Stretch — Stužková / Ples / Oslava (8 osôb)</option>
                   <option value="ford-excursion">Ford Excursion Stretch limuzína</option>
                   <option value="hyundai-staria">Hyundai Staria (8+1 osôb)</option>
@@ -832,6 +840,81 @@
     </section>
 
     <!-- FAQ -->
+        <section class="section section--ivory" id="recenzie" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Recenzie klientov</span>
+            <h2 id="reviews-heading">Čo hovoria naši zákazníci</h2>
+            <p class="lead">Ukážkové recenzie (demo) — po spustení ich nahradíme skutočnými hodnoteniami zákazníkov.</p>
+          </div>
+        </div>
+        <div class="testimonials-grid">
+          <figure class="testimonial-card reveal">
+            <div class="review-stars" aria-label="Hodnotenie 5 z 5">★★★★★</div>
+            <blockquote class="testimonial-card__quote">„Lincoln prišiel presne načas a vyzeral úchvatne. Pán Nemec bol ústretový a profesionálny, fotografie pri hrade sú nádherné. Odporúčame každému páru.“</blockquote>
+            <figcaption class="testimonial-card__author"><strong>Jana &amp; Martin K.</strong><span>Svadba • Lincoln Town Car</span></figcaption>
+          </figure>
+          <figure class="testimonial-card reveal">
+            <div class="review-stars" aria-label="Hodnotenie 5 z 5">★★★★★</div>
+            <blockquote class="testimonial-card__quote">„Prišli sme na stužkovú s celou partiou. Interiér s barom a svetlami bol hit celého večera. Vďaka za bezpečný odvoz domov.“</blockquote>
+            <figcaption class="testimonial-card__author"><strong>Tereza H.</strong><span>Stužková • Lincoln Stretch</span></figcaption>
+          </figure>
+          <figure class="testimonial-card reveal">
+            <div class="review-stars" aria-label="Hodnotenie 5 z 5">★★★★★</div>
+            <blockquote class="testimonial-card__quote">„Na letisko do Krakova nás odviezli Hyundai Staria pohodlne a bez stresu. Vodič sledoval let aj dopravu. Spoľahlivý partner.“</blockquote>
+            <figcaption class="testimonial-card__author"><strong>Ing. Peter S.</strong><span>Letiskový transfer • Hyundai Staria</span></figcaption>
+          </figure>
+          <figure class="testimonial-card reveal">
+            <div class="review-stars" aria-label="Hodnotenie 5 z 5">★★★★★</div>
+            <blockquote class="testimonial-card__quote">„Lexus LS600HL bol pre ženícha a rodičov dokonalý. Elegantný, tichý, so šoférom v obleku. Veľmi príjemný zážitok.“</blockquote>
+            <figcaption class="testimonial-card__author"><strong>Michal B.</strong><span>Svadba • Lexus LS600HL</span></figcaption>
+          </figure>
+          <figure class="testimonial-card reveal">
+            <div class="review-stars" aria-label="Hodnotenie 5 z 5">★★★★★</div>
+            <blockquote class="testimonial-card__quote">„Ford Excursion zaujal už pri príchode, celá partia bola nadšená. Komunikácia bola rýchla a férová, cena dohodou bez prekvapení.“</blockquote>
+            <figcaption class="testimonial-card__author"><strong>Lucia D.</strong><span>Oslava • Ford Excursion</span></figcaption>
+          </figure>
+          <figure class="testimonial-card reveal">
+            <div class="review-stars" aria-label="Hodnotenie 5 z 5">★★★★★</div>
+            <blockquote class="testimonial-card__quote">„Darčeková jazda k 50. narodeninám manžela bola dokonalé prekvapenie. Šofér bol trpezlivý a zastavil na fotenie v Tatrách.“</blockquote>
+            <figcaption class="testimonial-card__author"><strong>Eva M.</strong><span>Darčeková jazda • Lincoln</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="poradca" aria-labelledby="advisor-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Poradca výberu vozidla</span>
+            <h2 id="advisor-heading">Ktoré vozidlo sa hodí pre vás?</h2>
+            <p class="lead">Vyberte príležitosť a počet osôb — odporučíme vám ideálne vozidlo. Cena vždy dohodou.</p>
+          </div>
+        </div>
+        <form class="advisor" id="advisor-form" onsubmit="return false">
+          <label>Príležitosť
+            <select id="advisor-event">
+              <option value="svadba">Svadba</option>
+              <option value="oslava">Stužková / ples / oslava</option>
+              <option value="vip">VIP / firemná preprava</option>
+              <option value="transfer">Letiskový transfer</option>
+            </select>
+          </label>
+          <label>Počet osôb
+            <select id="advisor-people">
+              <option value="2">1 – 4 osoby</option>
+              <option value="6">5 – 8 osôb</option>
+              <option value="12">9 a viac</option>
+            </select>
+          </label>
+          <button type="button" class="btn btn--primary" id="advisor-btn">Odporučiť vozidlo</button>
+        </form>
+        <div class="advisor-result" id="advisor-result" aria-live="polite"></div>
+      </div>
+    </section>
+
     <section class="section section--alabaster" id="faq" aria-labelledby="faq-heading">
       <div class="container">
         <div class="section-header section-header--center">
@@ -953,7 +1036,7 @@
                   <label class="form-label" for="booking-vehicle">Vozidlo</label>
                   <select id="booking-vehicle" class="form-control">
                     <option value="lincoln-svadba">Lincoln Town Car Stretch (biela, 8 os.)</option>
-                    <option value="lexus-ls">Lexus LS Executive (čierna, 4 os.)</option>
+                    <option value="lexus-ls">Lexus LS600HL (čierna, 4 os.)</option>
                     <option value="lincoln-oslavy">Lincoln Stretch — Oslava / Stužková</option>
                     <option value="ford-excursion">Ford Excursion Stretch limuzína</option>
                     <option value="hyundai-staria">Hyundai Staria (8+1 osôb)</option>
@@ -1054,6 +1137,7 @@
             <li><a href="./sluzby/">Služby</a></li>
             <li><a href="./galeria/">Fotogaléria</a></li>
           <li><a href="./historia/">História</a></li>
+          <li><a href="./blog/">Blog</a></li>
             <li><a href="./cennik/">Cenník (Cena dohodou)</a></li>
             <li><a href="./kontakt/">Kontakt &amp; rezervácia</a></li>
           </ul>
