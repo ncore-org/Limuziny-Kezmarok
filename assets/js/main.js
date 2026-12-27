@@ -598,4 +598,53 @@
       document.body.appendChild(bar);
     }
   })();
+
+  // ---- Enterprise carousel recenzií ----
+  (() => {
+    const track = document.getElementById('rv-track');
+    if (!track) return;
+    const cards = [...track.children];
+    const dotsWrap = document.getElementById('rv-dots');
+    const perView = () => Math.max(1, Math.round(track.clientWidth / cards[0].getBoundingClientRect().width));
+    const pages = () => Math.max(1, cards.length - perView() + 1);
+    let idx = 0, timer;
+    const go = (i) => {
+      idx = (i + pages()) % pages();
+      track.scrollTo({ left: cards[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+      render();
+    };
+    const render = () => {
+      dotsWrap.innerHTML = '';
+      for (let i = 0; i < pages(); i++) {
+        const b = document.createElement('button');
+        b.type = 'button'; b.setAttribute('role', 'tab');
+        b.setAttribute('aria-label', `Recenzia ${i + 1}`);
+        b.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+        b.addEventListener('click', () => { go(i); restart(); });
+        dotsWrap.appendChild(b);
+      }
+    };
+    const restart = () => {
+      clearInterval(timer);
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => go(idx + 1), 6000);
+    };
+    document.getElementById('rv-prev').addEventListener('click', () => { go(idx - 1); restart(); });
+    document.getElementById('rv-next').addEventListener('click', () => { go(idx + 1); restart(); });
+    let st;
+    track.addEventListener('scroll', () => {
+      clearTimeout(st);
+      st = setTimeout(() => {
+        const x = track.scrollLeft;
+        let best = 0;
+        cards.forEach((c, i) => { if (Math.abs(c.offsetLeft - track.offsetLeft - x) < Math.abs(cards[best].offsetLeft - track.offsetLeft - x)) best = i; });
+        if (best !== idx) { idx = Math.min(best, pages() - 1); render(); }
+      }, 120);
+    }, { passive: true });
+    const car = document.getElementById('rv-carousel');
+    car.addEventListener('mouseenter', () => clearInterval(timer));
+    car.addEventListener('mouseleave', restart);
+    car.addEventListener('touchstart', () => clearInterval(timer), { passive: true });
+    window.addEventListener('resize', () => { idx = Math.min(idx, pages() - 1); render(); });
+    render(); restart();
+  })();
 })();
