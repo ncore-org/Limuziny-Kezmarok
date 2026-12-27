@@ -6,7 +6,7 @@ Profesionálna responzívna webová prezentácia pre **Limuzíny Kežmarok (Rudo
 
 - **Lincoln Town Car Stretch 120" (biela svadobná limuzína, až 8 osôb)** — svadby, stužkové, plesy, jubileá a večerné jazdy pod Tatrami
 - **Lexus LS Executive (čierna VIP & svadobná limuzína, až 4 osoby)** — svadobný sprievod, ženích, reprezentatívne jazdy
-- **Fiat Ducato Panorama Bus 3.0 D (7+1 osôb)** — letiskové transfery (Krakov, Katovice, Košice, Poprad-Tatry, Budapešť, Bratislava, Viedeň) a rozvoz svadobných hostí
+- **Hyundai Staria (8+1 osôb)** — letiskové transfery (Krakov, Katovice, Košice, Poprad-Tatry, Budapešť, Bratislava, Viedeň) a rozvoz svadobných hostí
 - **Cenník:** všetky jazdy sú nacenené individuálne (**Cena dohodou**)
 
 ## Štruktúra projektu (podadresáre)
@@ -32,7 +32,7 @@ Limuziny-Kezmarok/
 │   └── img/
 │       ├── hero/                   # Hero a interiérové vizuály
 │       ├── limuziny/               # Fotografie Lincoln Town Car Stretch & Lexus LS
-│       ├── transfery/              # Fotografie 7+1 Panorama Bus (exteriér a interiér)
+│       ├── transfery/              # Fotografie 8+1 Panorama Bus (exteriér a interiér)
 │       └── galeria/                # Fotografie realizácií a svadobných výzdob
 ├── favicon.svg
 ├── vercel.json
