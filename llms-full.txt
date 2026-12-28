@@ -23,8 +23,8 @@
      - Letisko Viedeň-Schwechat (VIE, Rakúsko)
    - Možnosť VIP limuzíny aj priestranného 8-miestneho vozidla (8+1 osôb, Hyundai Staria s klimatizáciou a veľkým batožinovým priestorom).
    - Cena: **Cena dohodou**.
-4. **Nočný rozvoz svadobných hostí a nonstop dispečing 24/7**
-   - Vďaka zázemiu Expres Taxi Kežmarok je k dispozícii nepretržitý dispečing pre bezpečný odvoz hostí zo svadieb a spoločenských akcií.
+4. **Nočný rozvoz svadobných hostí**
+   - Vďaka zázemiu Expres Taxi Kežmarok je zabezpečený spoľahlivý odvoz hostí zo svadieb a spoločenských akcií.
 
 ### História a tradícia
 Sekcia `/historia/` dokumentuje spomienkové klasické hranaté americké limuzíny, ktoré dlhé roky vozili mladomanželov a oslávencov v Kežmarku a okolí Vysokých Tatier, zatiaľ čo sekcia `/vozovy-park/` prezentuje aktuálnu ponuku vozidiel.
@@ -33,7 +33,6 @@ Sekcia `/historia/` dokumentuje spomienkové klasické hranaté americké limuz�
 - **Web:** https://ncore-org.github.io/Limuziny-Kezmarok/
 - **Facebook profil:** https://share.google/ZoYKRfmeklBqBXNF7
 - **Telefón (limuzíny, svadby — Rudolf Nemec):** +421 905 171 830
-- **Nonstop dispečing 24/7:** +421 905 524 555, +421 910 524 555, +421 948 524 555, +421 52 452 45 55
 - **Adresa:** Ivana Stodolu 2346/48, 060 01 Kežmarok, Slovensko
 - **Cenová politika:** Všetky jazdy a prenájmy majú individuálnu cenu (**Cena dohodou**).
 
@@ -44,12 +43,12 @@ Sekcia `/historia/` dokumentuje spomienkové klasické hranaté americké limuz�
 
 - **Services:** Chauffeur-driven wedding stretch limousines (up to 8 passengers) with custom floral decoration, executive VIP sedan transport, prom & celebration rides, wedding guest shuttles, and private 1 to 8+1 passenger airport transfers to **Poprad-Tatry (TAT), Košice (KSC), Kraków (KRK), Katowice (KTW), Budapest (BUD), Bratislava (BTS), and Vienna (VIE)**.
 - **Pricing:** Custom quote by agreement (*Cena dohodou*) tailored to route, duration, and event schedule.
-- **Direct Booking Phone / WhatsApp:** +421 905 171 830 (24/7 dispatch: +421 905 524 555)
+- **Direct Booking Phone / WhatsApp:** +421 905 171 830
 - **Official Website:** https://ncore-org.github.io/Limuziny-Kezmarok/
 - **Official Facebook Page:** https://share.google/ZoYKRfmeklBqBXNF7
 
 ## Current fleet (updated)
-Lincoln Town Car Stretch (white), Ford Excursion Stretch limousine, Lexus LS VIP sedan, Hyundai Staria minivan (8+1). History: classic boxy Lincoln limousines and Fiat Ducato Panorama Bus (see /historia/). Price: by agreement.
+Lincoln Town Car Stretch (white), Ford Excursion Stretch limousine, Lexus LS600HL sedan, Hyundai Staria minivan (8+1). History: classic boxy Lincoln limousines and Fiat Ducato Panorama Bus (see /historia/). Price: by agreement.
 
 ## Blog
 - Cena prenájmu limuzíny: od čoho závisí a ako ušetriť: https://ncore-org.github.io/Limuziny-Kezmarok/blog/cena-prenajmu-limuziny-od-coho-zavisi/
